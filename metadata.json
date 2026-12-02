@@ -1,0 +1,6 @@
+{
+  "name": "MEETCOM",
+  "description": "Meet Better. Plan Smarter. Enterprise meeting room booking, conflict prevention, and workspace scheduling system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

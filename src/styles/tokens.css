@@ -1,0 +1,42 @@
+:root {
+  /* Brand Palette */
+  --color-navy: #142B4A;
+  --color-navy-hover: #0F213A;
+  --color-blue: #2563EB;
+  --color-blue-hover: #1D4ED8;
+  --color-blue-light: #DBEAFE;
+  --color-bg: #F5F7FA;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F8FAFC;
+
+  /* Semantic Palette */
+  --color-success: #16A34A;
+  --color-success-bg: #F0FDF4;
+  --color-warning: #F59E0B;
+  --color-warning-bg: #FFFBEB;
+  --color-danger: #DC2626;
+  --color-danger-bg: #FEF2F2;
+
+  /* Typography & Borders */
+  --color-text: #172033;
+  --color-text-secondary: #64748B;
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  /* Font Families */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Elevation */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-subtle: 0 1px 2px rgba(20, 43, 74, 0.04);
+  --shadow-modal: 0 20px 40px -12px rgba(20, 43, 74, 0.16);
+
+  /* Layout Dimensions */
+  --sidebar-width: 256px;
+  --topbar-height: 64px;
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
